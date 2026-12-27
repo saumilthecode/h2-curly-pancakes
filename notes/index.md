@@ -69,6 +69,10 @@ Grouped by LT and C topic.
 - [[LT12d Merge Sort]]: divide and merge, always `O(n log n)`
 - [[LT12e Quick Sort]]: pivot and partition, in-place and non-in-place
 
+### LT13 OOP
+
+- [[LT13a Pre-OOP]]: a record as a tuple, and why that isn't enough
+
 ## C topics
 
 ### C2 Data Representations
@@ -92,6 +96,10 @@ Grouped by LT and C topic.
 
 - [[C5a Python with SQLite]]: `sqlite3` from Python: create, insert from CSV, update, delete, fetch
 - [[C5b Concept Clarification]]: null keys, auto-increment, deletion denied, quotes, `?`
+
+### C7 Web Application
+
+- [[C7 Airline Database|C7 Part 4.1 Airline Database]]: import from text and CSV, look up a flight
 
 ## Back to Basics
 
